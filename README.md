@@ -13,6 +13,7 @@ Classes:
 -enum Axis -> x, y, z
 
 -enum Side implements Index-> MIN, PLUS
+                              
                               getValue() (Index)
 
 -interface Index -> getValue()
