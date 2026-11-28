@@ -21,4 +21,4 @@ Classes:
 -enum Facelet -> O, W, G, R, Y, B
 
 -class Cube3x3 -> rotate(Axis, Side, Index[], Rotation)
-                -> static getCube(Facelet[3][2]) returns cubelet[3][3][3]
+                -> static getCube(Facelet[3][2]) returns EnumMap<Facelet, Axis>[3][3][3]
