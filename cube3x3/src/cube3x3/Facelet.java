@@ -7,6 +7,4 @@ public enum Facelet {
     Y,//Yellow
     G,//Green
     B;//Blue
-    
-    final public static Facelet[][] RYB = {{O, R}, {W, Y}, {G, B}};
 }
